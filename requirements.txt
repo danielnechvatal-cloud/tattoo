@@ -1,0 +1,16 @@
+# requirements.txt - Závislosti pro backend
+flask==2.3.3
+flask-sqlalchemy==3.0.5
+flask-cors==4.0.0
+opencv-python==4.8.1.78
+mediapipe==0.10.3
+pillow==10.0.1
+numpy==1.24.3
+requests==2.31.0
+openai==0.28.1
+torch==2.0.1
+transformers==4.33.2
+diffusers==0.20.2
+sqlalchemy==2.0.20
+python-dotenv==1.0.0
+gunicorn==21.2.0

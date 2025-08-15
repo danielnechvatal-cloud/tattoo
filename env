@@ -1,0 +1,24 @@
+# .env - Environment proměnné (NIKDY necommitujte do git!)
+
+# Backend konfigurace
+SECRET_KEY=your-super-secret-key-change-this-in-production
+DATABASE_URL=sqlite:///tattoo_app.db
+FLASK_ENV=development
+
+# OpenAI API (pro AI generování tetování)
+OPENAI_API_KEY=your-openai-api-key-here
+
+# Pro produkci použijte PostgreSQL
+# DATABASE_URL=postgresql://username:password@localhost:5432/tattoo_app
+
+# Firebase (pro push notifikace)
+FIREBASE_SERVER_KEY=your-firebase-server-key
+
+# Stripe (pro platby)
+STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key
+STRIPE_PUBLISHABLE_KEY=pk_test_your_stripe_publishable_key
+
+# Další konfigurace
+PORT=5000
+DEBUG=true
+CORS_ORIGINS=http://localhost:3000,http://localhost:19006
